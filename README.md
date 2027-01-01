@@ -1,90 +1,94 @@
-<div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.webp"><img src="./assets/hero-light.webp" width="100%" alt="Thomas Johnson. Software engineer building full-stack apps, with AI where it actually helps. Open to Summer 2027 internships."></picture>
 
-# Hi, I'm Thomas Johnson
+<p align="center">
+<a href="https://portfolio-rouge-sigma-75.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-portfolio-dark.png"><img src="./assets/link-portfolio-light.png" height="42" alt="Portfolio"></picture></a>
+<a href="https://portfolio-rouge-sigma-75.vercel.app/SWE_Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-resume-dark.png"><img src="./assets/link-resume-light.png" height="42" alt="Resume"></picture></a>
+<a href="https://www.linkedin.com/in/thomas-johnson-821603327/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.png"><img src="./assets/link-linkedin-light.png" height="42" alt="LinkedIn"></picture></a>
+<a href="mailto:islandcity57@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.png"><img src="./assets/link-email-light.png" height="42" alt="Email"></picture></a>
+</p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=3000&pause=1200&center=true&vCenter=true&width=520&height=40&lines=Software+Engineering+%40+SJSU;Full-Stack+Development;Applied+Machine+Learning;Seeking+Summer+2027+SWE+Internships&color=FFFFFF"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=3000&pause=1200&center=true&vCenter=true&width=520&height=40&lines=Software+Engineering+%40+SJSU;Full-Stack+Development;Applied+Machine+Learning;Seeking+Summer+2027+SWE+Internships&color=111111" alt="Software Engineering at SJSU. Full-stack development. Applied machine learning. Seeking Summer 2027 SWE internships."></picture>
+Software engineering student at **San José State**, class of 2028. I build full-stack apps and contribute to SJSU's Software & Computer Engineering Society. Originally from Kobe, Japan. English / 日本語.
 
-<a href="https://portfolio-rouge-sigma-75.vercel.app"><img src="https://img.shields.io/badge/Portfolio-242938?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/thomas-johnson-821603327/"><img src="https://img.shields.io/badge/LinkedIn-242938?style=for-the-badge" alt="LinkedIn"></a>
-<a href="mailto:islandcity57@gmail.com"><img src="https://img.shields.io/badge/Email-242938?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-
-</div>
-
-## About
-
-- Software engineering student at **San José State University**, class of 2028
-- Developer at SJSU's **Software & Computer Engineering Society**
-- Looking for a **Summer 2027 software engineering internship**
-- San Francisco Bay Area · English / 日本語
-
-## Tech stack
-
-<div align="center">
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,java,react,nextjs,tailwind,nodejs,express,fastapi,postgres,supabase,pytorch,docker,vercel,git&perline=8&theme=dark"><img src="https://skillicons.dev/icons?i=ts,js,py,java,react,nextjs,tailwind,nodejs,express,fastapi,postgres,supabase,pytorch,docker,vercel,git&perline=8&theme=light" alt="TypeScript, JavaScript, Python, Java, React, Next.js, Tailwind CSS, Node.js, Express, FastAPI, PostgreSQL, Supabase, PyTorch, Docker, Vercel, Git"></picture>
-
-</div>
-
-## Projects
-
-<table>
-<tr>
-<td colspan="2" valign="top">
+## Selected work
 
 ### Facial Recognition Door Access
 
-Face recognition that replaced the key to our engineering society's office. I built the frontend and collaborated on the FPGA pipeline.
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline-dark.webp"><img src="./assets/pipeline-light.webp" width="100%" alt="Camera, Kria KV260 FPGA, 512-dimensional embedding, cosine match in PostgreSQL, FastAPI unlock service, door unlocks"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nodejs,fastapi,postgres,docker&theme=dark"><img src="https://skillicons.dev/icons?i=react,nodejs,fastapi,postgres,docker&theme=light" alt="React, Node.js, FastAPI, PostgreSQL, Docker" height="28"></picture>
+Replaced the physical key to our society's office. Members walk up, get recognized, and the door opens. I built the React and Node.js frontend and collaborated on the FPGA pipeline.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://devcore-livid.vercel.app"><img src="./assets/project-devcore.webp" width="100%" alt="DevCore Inventory Tracker screenshot"></a>
+
+**DevCore Inventory Tracker**<br>
+Grocery inventory with expiry tracking, reorder alerts, and per-product demand forecasts. Team project.
+
+<sub>Next.js · PostgreSQL · Supabase · Vitest</sub>
+
+[Live site](https://devcore-livid.vercel.app) (sign-in) · [Source](https://github.com/danganhthuho/DevCore)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://mercari-clone-beige.vercel.app"><img src="./assets/project-market.webp" width="100%" alt="Mercari Clone screenshot"></a>
+
+**Mercari Clone**<br>
+Marketplace that drafts your listing from a photo, with offers, reviews, and Stripe checkout.
+
+<sub>Next.js · TypeScript · Supabase · Stripe · Claude API</sub>
+
+[Live demo](https://mercari-clone-beige.vercel.app) · [Source](https://github.com/itsnotvii/mercari-clone)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### Mercari Clone
+<a href="https://digit-classifier-ten.vercel.app"><img src="./assets/project-digit.webp" width="100%" alt="Digit Classifier screenshot"></a>
 
-Marketplace with AI-drafted listings from a photo, offers, reviews, and Stripe checkout.
+**Digit Classifier**<br>
+CNN trained from scratch to 99.2% test accuracy on MNIST, running entirely in the browser.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs,ts,supabase,tailwind&theme=dark"><img src="https://skillicons.dev/icons?i=nextjs,ts,supabase,tailwind&theme=light" alt="Next.js, TypeScript, Supabase, Tailwind CSS" height="28"></picture>
+<sub>PyTorch · ONNX · React</sub>
 
-[Demo](https://mercari-clone-beige.vercel.app) · [Code](https://github.com/itsnotvii/mercari-clone)
-
-</td>
-<td width="50%" valign="top">
-
-### DevCore Inventory Tracker
-
-Stock and expiry tracking with per-product demand forecasts and role-based access.
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs,postgres,supabase,vitest&theme=dark"><img src="https://skillicons.dev/icons?i=nextjs,postgres,supabase,vitest&theme=light" alt="Next.js, PostgreSQL, Supabase, Vitest" height="28"></picture>
-
-[Site](https://devcore-livid.vercel.app) (sign-in required)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Digit Classifier
-
-CNN trained from scratch to 99.2% test accuracy on MNIST, running entirely in the browser with ONNX.
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch,py,react&theme=dark"><img src="https://skillicons.dev/icons?i=pytorch,py,react&theme=light" alt="PyTorch, Python, React" height="28"></picture>
-
-[Demo](https://digit-classifier-ten.vercel.app) · [Code](https://github.com/itsnotvii/digit-classifier)
+[Live demo](https://digit-classifier-ten.vercel.app) · [Source](https://github.com/itsnotvii/digit-classifier)
 
 </td>
 <td width="50%" valign="top">
 
-### Expense Tracker
+<a href="https://expense-tracker-three-hazel-55.vercel.app"><img src="./assets/project-expense.webp" width="100%" alt="Expense Tracker screenshot"></a>
 
+**Expense Tracker**<br>
 Dashboard for spending, income, and net worth, with recurring entries and period filters.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nodejs,express,postgres&theme=dark"><img src="https://skillicons.dev/icons?i=react,nodejs,express,postgres&theme=light" alt="React, Node.js, Express, PostgreSQL" height="28"></picture>
+<sub>React · Node.js · Express · PostgreSQL</sub>
 
-[Demo](https://expense-tracker-three-hazel-55.vercel.app) · [Code](https://github.com/itsnotvii/expense-tracker)
+[Live demo](https://expense-tracker-three-hazel-55.vercel.app) · [Source](https://github.com/itsnotvii/expense-tracker)
 
 </td>
 </tr>
 </table>
+
+## Stack
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-typescript-dark.png"><img src="./assets/stack-typescript-light.png" height="38" alt="TypeScript"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-javascript-dark.png"><img src="./assets/stack-javascript-light.png" height="38" alt="JavaScript"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-python-dark.png"><img src="./assets/stack-python-light.png" height="38" alt="Python"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-java-dark.png"><img src="./assets/stack-java-light.png" height="38" alt="Java"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-react-dark.png"><img src="./assets/stack-react-light.png" height="38" alt="React"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-nextjs-dark.png"><img src="./assets/stack-nextjs-light.png" height="38" alt="Next.js"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-nodejs-dark.png"><img src="./assets/stack-nodejs-light.png" height="38" alt="Node.js"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-express-dark.png"><img src="./assets/stack-express-light.png" height="38" alt="Express"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-fastapi-dark.png"><img src="./assets/stack-fastapi-light.png" height="38" alt="FastAPI"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-tailwindcss-dark.png"><img src="./assets/stack-tailwindcss-light.png" height="38" alt="Tailwind CSS"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-postgresql-dark.png"><img src="./assets/stack-postgresql-light.png" height="38" alt="PostgreSQL"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-supabase-dark.png"><img src="./assets/stack-supabase-light.png" height="38" alt="Supabase"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-pytorch-dark.png"><img src="./assets/stack-pytorch-light.png" height="38" alt="PyTorch"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-onnx-dark.png"><img src="./assets/stack-onnx-light.png" height="38" alt="ONNX"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-docker-dark.png"><img src="./assets/stack-docker-light.png" height="38" alt="Docker"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-git-dark.png"><img src="./assets/stack-git-light.png" height="38" alt="Git"></picture>
+</p>
